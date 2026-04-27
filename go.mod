@@ -1,6 +1,6 @@
 module github.com/AndreasAugustin/go-gitmoji-cli
 
-go 1.20
+go 1.21
 
 require (
 	github.com/charmbracelet/bubbles v0.20.0
@@ -10,10 +10,10 @@ require (
 	github.com/mattn/go-isatty v0.0.20
 	github.com/muesli/mango-cobra v1.2.0
 	github.com/muesli/roff v0.1.0
-	github.com/sirupsen/logrus v1.9.3
+	github.com/sirupsen/logrus v1.9.4
 	github.com/spf13/cobra v1.8.1
 	github.com/spf13/viper v1.19.0
-	github.com/stretchr/testify v1.9.0
+	github.com/stretchr/testify v1.10.0
 )
 
 require (
